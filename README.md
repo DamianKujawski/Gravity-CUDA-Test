@@ -11,7 +11,7 @@ A 3D simulation of a cosmic explosion. CUDA is used to simulate individual parti
 
 ## Demo
 
-[Watch simulation demo](https://youtu.be/E7NBFxULg2I)
+[![Watch presentation video 1](https://img.youtube.com/vi/E7NBFxULg2I/hqdefault.jpg)](https://www.youtube.com/watch?v=E7NBFxULg2I)
 
 ## Run
 
